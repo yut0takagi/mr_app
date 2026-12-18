@@ -112,7 +112,7 @@ def main():
             st.dataframe(df.head())  # 確認用
             if st.button("クイズ開始"):
                 st.session_state.quiz_list = build_quiz(df, n_questions)
-                st.experimental_rerun()
+                st.rerun()
         else:
             st.info("CSVをアップしてください。")
 
